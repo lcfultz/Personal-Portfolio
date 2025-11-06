@@ -1,0 +1,195 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Savate:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Savate:ital,wght@0,200..900;1,200..900&display=swap');
+
+.main-box {
+    width: 1280px;
+    height: 700px;
+    background-color: #080808;
+}
+
+.header {
+    width: 1110px;
+    height: 70px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    background-color: #1B1B1B;
+    margin-left: 85px;
+    margin-right: 85px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation .banner {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 717px;
+    height: 18px;
+    font-family: 'IBM Plex Mono', monospace;
+    margin-left: 95px;
+    margin-top: 24px;
+}
+
+.navigation ul li a{
+    color: #9C9C9C;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    text-decoration: none;
+    letter-spacing: 1%;
+    line-height: 100%;
+}
+
+.navigation .links {
+    width: 107.54px;
+    height: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 95.46px;
+}
+
+.navigation .links a {
+    gap: 25px;
+}
+
+.links .LinkedIn {
+    margin-top: 26px;
+}
+
+.links .Behance {
+    margin-top: 28px;
+}
+
+.links .Twitter {
+    margin-top: 28px;
+}
+
+.main-section {
+    display: flex;
+}
+
+.main-section .left-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 538px;
+    height: 247px;
+    margin-left: 180px;
+    margin-top: 131px;
+}
+
+.main-section .left-side h1 {
+    font-family: 'Raleway', sans-serif;
+    color: white;
+    width: 426px;
+    height: 72px;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    gap: 10px;
+    font-size: 44px;
+    font-weight: 800;
+    font-style: Extrabold;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.main-section .left-side p {
+    font-family: 'ibm plex mono', monospace;
+    color: #9C9C9C;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 1%;
+}
+
+.Button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 307.89px;
+    height: 63px;
+    border-radius: 4px;
+    border: 1px;
+    padding: 21px 64px 21px 64px;
+    gap: 10px;
+    background-color: #3F8E00;
+    border-color: #62BA1B;
+    box-shadow: 0px 8px 30px 0px #3F8E0080;
+    margin-top: 30px;
+}
+
+.Button a {
+    font-family: 'IBM Plex Mono', monospace;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: 1%;
+    font-style: Bold;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.right-side {
+    display: flex;
+    justify-content: center;
+    width: 350px;
+    height: 350px;
+    margin-top: 80px;
+    margin-right: 180px;
+    margin-left: 75px;
+}
+
+.right-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    margin-left: 180px;
+}
+
+.footer p {
+    font-family: 'IBM Plex Mono', monospace;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    margin-top: 60px;
+}
+
+.footer .footer-resources {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    width: 920px;
+    height: 60px;
+    margin-bottom: 45px;
+}
+
+.imgbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 40px;
+    border: 1px solid #1B1B1B;
+    border-radius: 10px;
+}
